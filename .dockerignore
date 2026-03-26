@@ -1,0 +1,29 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+coverage/
+
+# Logs
+npm-debug.log
+yarn-error.log
+*.log
+
+# Git/Environment
+.git/
+.gitignore
+.env
+.env.*
+.dockerignore
+Dockerfile
+
+# IDEs and Misc
+.vscode/
+.idea/
+.DS_Store
+README.md
